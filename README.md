@@ -75,3 +75,11 @@ the domain in Vercel, add a redirect from `/menu` to `/#menu` (a one-line rewrit
 
 Semantic landmarks, alt text on every content image, visible focus rings, keyboard
 navigation in the lightbox (Esc, arrow keys), and reduced-motion fallbacks.
+
+---
+
+## Built by Tangison
+
+Website designed and built by [Tangison](https://tangison.com) — Tangison Studio, Windhoek, Namibia.
+
+**Website:** [tangison.com](https://tangison.com) · **Studio:** [studio.tangison.com](https://studio.tangison.com)
